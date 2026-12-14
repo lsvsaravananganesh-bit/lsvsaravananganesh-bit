@@ -3,7 +3,7 @@
 
 # Hi, I'm Saravanan Ganesh 👋
 
-### ECE Undergraduate | Digital Design • FPGA • Embedded Systems • IoT • Web Development
+### ECE Undergraduate | Digital Design • FPGA • RTL Design • Web Development
 
 I enjoy building circuits, exploring digital hardware, and creating practical software projects that solve real problems.
 
