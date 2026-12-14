@@ -49,6 +49,17 @@ I am an Electronics and Communication Engineering undergraduate passionate about
 - **Hardware:** Arduino, ESP32, sensors, GPIO and circuit simulation.
 - **Software:** C, Python, Java, JavaScript and basic web development.
 
+## IDE / EDA Tools I Use
+
+<div align="center">
+
+| **FPGA & EDA** | **Embedded & Simulation** | **Development Environment** |
+|:---:|:---:|:---:|
+| <img src="https://img.shields.io/badge/Xilinx_Vivado-EF4444?style=for-the-badge&logo=amd&logoColor=white" alt="Xilinx Vivado" /> | <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino IDE" /> | <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" /> |
+| **RTL simulation & waveform analysis** | <img src="https://img.shields.io/badge/Wokwi-Circuit_Simulator-7C3AED?style=for-the-badge" alt="Wokwi" /> | <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> |
+
+</div>
+
 ## Featured Projects
 
 ### Digital Design & Hardware
