@@ -31,7 +31,7 @@ I am an Electronics and Communication Engineering undergraduate passionate about
 
 ### DIGITAL DESIGN & RTL
 
-<img src="https://img.shields.io/badge/Verilog_HDL- practiced-8A2BE2?style=for-the-badge&logo=verilog&logoColor=white" alt="Verilog HDL" />
+<img src="https://img.shields.io/badge/Verilog_HDL-Practicing-8A2BE2?style=for-the-badge&logo=verilog&logoColor=white" alt="Verilog HDL" />
 <img src="https://img.shields.io/badge/SystemVerilog-Fundamentals-1E6FEB?style=for-the-badge" alt="SystemVerilog fundamentals" />
 <img src="https://img.shields.io/badge/Digital_Logic-Design-0F766E?style=for-the-badge" alt="Digital logic design" />
 <img src="https://img.shields.io/badge/RTL-Testbenches-6D28D9?style=for-the-badge" alt="RTL and testbenches" />
