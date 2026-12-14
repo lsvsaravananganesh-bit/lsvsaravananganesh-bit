@@ -31,7 +31,7 @@ I am an Electronics and Communication Engineering undergraduate passionate about
 
 | **I have practised** | **I'm learning** | **On my roadmap** |
 |:---:|:---:|:---:|
-| <img src="https://skillicons.dev/icons?i=c,python,html,css,js" alt="C, Python, HTML, CSS and JavaScript" /> | <img src="https://skillicons.dev/icons?i=verilog" alt="Verilog" /> | <img src="https://skillicons.dev/icons?i=matlab" alt="MATLAB" /> |
+| <img src="https://skillicons.dev/icons?i=c,python,html,css,js" alt="C, Python, HTML, CSS and JavaScript" /> | <img src="https://img.shields.io/badge/Verilog%20HDL-6D28D9?style=flat-square" alt="Verilog HDL" /> | **ASIC design concepts** |
 | <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub and VS Code" /> | **SystemVerilog** · **Vivado** | **CMOS & VLSI** |
 | <img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" /> **Wokwi** | **RTL design & testbenches** | **Low-power design** |
 | **Digital logic & circuits** | **FPGA design flow** | **RTL verification** |
