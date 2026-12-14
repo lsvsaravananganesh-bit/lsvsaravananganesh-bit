@@ -3,9 +3,9 @@
 
 # Hi, I'm Saravanan Ganesh 👋
 
-### ECE Undergraduate | Digital Design • FPGA • RTL Design • Web Development
+### ECE Undergraduate | Digital Circuit Design | VLSI Design | Verilog HDL | FPGA
 
-I enjoy building circuits, exploring digital hardware, and creating practical software projects that solve real problems.
+I am an Electronics and Communication Engineering undergraduate passionate about digital circuits, RTL design, and VLSI. I enjoy understanding hardware from the logic level and turning design concepts into working simulations and practical projects.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lsvsaravananganesh-bit.github.io/My-Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lsvsaravananganesh/)
@@ -17,52 +17,60 @@ I enjoy building circuits, exploring digital hardware, and creating practical so
 
 ## About Me
 
-- 🎓 B.Tech student in **Electronics and Communication Engineering** at G. Pulla Reddy Engineering College.
-- 🔧 Interested in **VLSI, digital logic design, FPGA development, Embedded Systems, and IoT**.
-- 💡 I love building circuits and understanding how hardware works at the logic level.
-- 🧪 Practising Verilog design, simulation, testbenches, and FPGA workflows.
-- 🌐 Also building responsive web applications and practical software prototypes.
-- 🌱 Currently strengthening my foundations in digital design, Embedded C, Python, JavaScript, and IoT.
-- 🤝 Open to learning, technical collaboration, and meaningful engineering projects.
+- 🎓 B.Tech undergraduate in **Electronics and Communication Engineering** at G. Pulla Reddy Engineering College.
+- 🔬 Focused on **Digital Circuit Design, VLSI Design, RTL Design, and FPGA-based development**.
+- ⚙️ Interested in understanding digital systems from logic gates to synthesizable RTL.
+- 🧪 Practising Verilog HDL, testbench development, simulation, waveform analysis, and FPGA workflows.
+- 💡 Exploring low-power digital design, CMOS fundamentals, and semiconductor technologies.
+- 🌐 I also build software and web projects to apply engineering ideas to practical problems.
+- 🤝 Open to technical learning, research opportunities, and meaningful engineering collaborations.
 
-## Technical Interests & Tools
+## Core Technical Interests
 
-| Area | Tools / Technologies |
+| Domain | Skills / Tools |
 |---|---|
-| Digital Design | Verilog HDL, SystemVerilog fundamentals, combinational and sequential logic |
-| FPGA & EDA | Xilinx Vivado, simulation, waveform analysis |
-| Embedded & IoT | Arduino, ESP32, sensors, LCD, basic interfacing |
+| Digital Electronics | Logic gates, combinational circuits, sequential circuits, arithmetic circuits |
+| RTL Design | Verilog HDL, SystemVerilog fundamentals, testbenches, waveform debugging |
+| VLSI Fundamentals | RTL-to-hardware concepts, CMOS fundamentals, low-power digital design |
+| FPGA & EDA | Xilinx Vivado, RTL simulation, synthesis concepts, waveform analysis |
+| Embedded Systems | Embedded C, Arduino, ESP32, sensors, peripheral interfacing |
 | Programming | C, Python, Java, JavaScript |
 | Web Development | HTML, CSS, JavaScript, React fundamentals |
 | Developer Tools | Git, GitHub, VS Code, Wokwi |
 
 ## Featured Projects
 
-### Hardware & Digital Design
-- **[32-bit ALU](https://github.com/lsvsaravananganesh-bit/32bit-alu)** — Verilog-based ALU design and simulation practice.
-- **Embedded and IoT experiments** — Explore my repositories for circuit, microcontroller, and sensor-based work.
+### Digital Design & Hardware
 
-### Software & Applied Projects
-- **[SmartBro](https://smartbro-portal.onrender.com/)** — EdTech project focused on student progress monitoring; recognised with 2nd Prize at ANVESH '26.
+- **[32-bit ALU](https://github.com/lsvsaravananganesh-bit/32bit-alu)** — Verilog-based arithmetic and logic unit design, with simulation and testbench practice.
+- **Digital Logic & FPGA Practice** — Exploring digital circuits, RTL coding, simulation, and waveform analysis using Vivado.
+- **Embedded and IoT Experiments** — Circuit and sensor-interfacing projects using microcontrollers.
+
+### Software & Applied Engineering
+
+- **[SmartBro](https://smartbro-portal.onrender.com/)** — EdTech platform focused on student progress monitoring; recognised with 2nd Prize at ANVESH '26.
 - **[UnseenGo AI](https://lsvsaravananganesh-bit.github.io/Unseen-Go-AI/)** — Hidden-gem tourism discovery project focused on exploring places across India.
-- **[CampusBite](http://6b10cbe139042.site123.me/)** — Campus-focused food discovery prototype created for the Swiggy Food for Thought 2.0 challenge.
+- **[CampusBite](http://6b10cbe139042.site123.me/)** — Campus-focused food discovery prototype developed for the Swiggy Food for Thought 2.0 challenge.
 - **[ECEPath — ECE Skills Enhancer](https://github.com/lsvsaravananganesh-bit/ECE-Skills-Enhancer)** — Career and skills exploration platform for ECE students.
-- **[Personal Portfolio](https://lsvsaravananganesh-bit.github.io/My-Portfolio/)** — My portfolio website and project showcase.
+- **[Personal Portfolio](https://lsvsaravananganesh-bit.github.io/My-Portfolio/)** — Portfolio website and project showcase.
 
 ## Achievements & Activities
+
 - 🏆 **2nd Prize — EdTech**, ANVESH '26, IEEE CS GPREC Web Development Hackathon (SmartBro).
 - 🥈 **2nd Place — Samarth Foundation.**
 - 🎓 **PALS IIT Initiative — Student Leader.**
 
 ## Current Learning Focus
-- Digital electronics and RTL design
-- Verilog coding, testbench development, and waveform debugging
-- FPGA design flow using Vivado
-- Embedded C, ESP32, and sensor interfacing
-- Low-power digital design concepts
-- Responsive web development and practical application building
+
+- Digital circuit design and advanced digital electronics
+- Verilog HDL, RTL design, and SystemVerilog fundamentals
+- Testbench writing, simulation, and waveform debugging
+- FPGA design flow and Xilinx Vivado
+- VLSI fundamentals, CMOS concepts, and low-power digital design
+- Embedded C and microcontroller interfacing
 
 ## GitHub Overview
+
 <div align="center">
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=lsvsaravananganesh-bit&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lsvsaravananganesh-bit&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" />
@@ -70,10 +78,11 @@ I enjoy building circuits, exploring digital hardware, and creating practical so
 </div>
 
 ---
+
 <div align="center">
 
-### Let's build, learn, and engineer something meaningful.
+### Designing digital systems. Exploring VLSI. Building with purpose.
 
-*Learning by designing. Improving by building.*
+*Learning the fundamentals. Practising the design. Growing as an engineer.*
 
 </div>
