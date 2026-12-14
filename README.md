@@ -25,18 +25,59 @@ I am an Electronics and Communication Engineering undergraduate passionate about
 - 🌐 I also build software and web projects to apply engineering ideas to practical problems.
 - 🤝 Open to technical learning, research opportunities, and meaningful engineering collaborations.
 
-## Core Technical Interests
+## Technical Skills & Engineering Toolkit
 
-| Domain | Skills / Tools |
+<div align="center">
+
+### DIGITAL DESIGN & RTL
+
+<img src="https://img.shields.io/badge/Verilog_HDL- practiced-8A2BE2?style=for-the-badge&logo=verilog&logoColor=white" alt="Verilog HDL" />
+<img src="https://img.shields.io/badge/SystemVerilog-Fundamentals-1E6FEB?style=for-the-badge" alt="SystemVerilog fundamentals" />
+<img src="https://img.shields.io/badge/Digital_Logic-Design-0F766E?style=for-the-badge" alt="Digital logic design" />
+<img src="https://img.shields.io/badge/RTL-Testbenches-6D28D9?style=for-the-badge" alt="RTL and testbenches" />
+
+### FPGA, SIMULATION & HARDWARE
+
+<img src="https://img.shields.io/badge/Xilinx-Vivado-EF4444?style=for-the-badge&logo=amd&logoColor=white" alt="Xilinx Vivado" />
+<img src="https://img.shields.io/badge/FPGA-Design_Flow-2563EB?style=for-the-badge" alt="FPGA design flow" />
+<img src="https://img.shields.io/badge/Arduino-IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino IDE" />
+<img src="https://img.shields.io/badge/Wokwi-Circuit_Simulation-7C3AED?style=for-the-badge" alt="Wokwi" />
+
+### PROGRAMMING LANGUAGES
+
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+
+### WEB & APPLICATION DEVELOPMENT
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+
+### DEVELOPER WORKFLOW
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+
+</div>
+
+### Design Knowledge & Practice
+
+| Area | Topics |
 |---|---|
-| Digital Electronics | Logic gates, combinational circuits, sequential circuits, arithmetic circuits |
-| RTL Design | Verilog HDL, SystemVerilog fundamentals, testbenches, waveform debugging |
-| VLSI Fundamentals | RTL-to-hardware concepts, CMOS fundamentals, low-power digital design |
-| FPGA & EDA | Xilinx Vivado, RTL simulation, synthesis concepts, waveform analysis |
-| Embedded Systems | Embedded C, Arduino, ESP32, sensors, peripheral interfacing |
-| Programming | C, Python, Java, JavaScript |
-| Web Development | HTML, CSS, JavaScript, React fundamentals |
-| Developer Tools | Git, GitHub, VS Code, Wokwi |
+| **Digital Logic** | Logic gates, Boolean algebra, multiplexers, decoders, adders, comparators |
+| **RTL Design** | Combinational and sequential logic, ALU design, Verilog modules, testbench fundamentals |
+| **Verification** | Functional simulation, test cases, waveform inspection and debugging |
+| **FPGA Concepts** | RTL synthesis concepts, FPGA design flow and implementation fundamentals |
+| **VLSI Foundations** | CMOS fundamentals, RTL-to-hardware concepts and low-power design exploration |
+| **Embedded Hardware** | Microcontrollers, GPIO, sensors and peripheral interfacing |
+
+<sub>Skill labels reflect hands-on practice and current learning — not claims of professional proficiency.</sub>
 
 ## Featured Projects
 
