@@ -99,6 +99,19 @@ I am an Electronics and Communication Engineering undergraduate passionate about
 <img src="https://streak-stats.demolab.com?user=lsvsaravananganesh-bit&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
+## Contact Me
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lsvsaravananganesh@gmail.com)
+[![Call](https://img.shields.io/badge/Phone-%2B91%2099636%2023910-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919963623910)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919963623910)
+
+**Email:** [lsvsaravananganesh@gmail.com](mailto:lsvsaravananganesh@gmail.com)  
+**Phone:** [+91 99636 23910](tel:+919963623910)
+
+</div>
+
 ---
 
 <div align="center">
